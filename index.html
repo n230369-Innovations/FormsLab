@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FormsLab | Explore HTML Forms</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="format.css">
+    <link rel="stylesheet" href="media.css">
+    <link rel="stylesheet" href="/css/phase2.css">
+</head>
+<body>
+    <!-- SIDEBAR -->
+    <aside id="sidebar">
+        <header class="sidebar-header">
+            <h1>FormsLab<span>.</span></h1>
+            <button id="crossmark">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </header>
+        <!-- PHASE NAVIGATION -->
+        <nav class="phase-navigation">
+            <p class="nav-heading">LEARNING PATH</p>
+            <a href="#phase1"><span>01</span> Input Types</a>
+            <a href="#phase2"><span>02</span> Input Attributes</a>
+            <a href="#phase3"><span>03</span> Labels & Groups</a>
+            <a href="#phase4"><span>04</span> Text Field Styles</a>
+            <a href="#phase5"><span>05</span> Selection Controls</a>
+            <a href="#phase6"><span>06</span> Date & Numbers</a>
+            <a href="#phase7"><span>07</span> Uploads & Buttons</a>
+            <a href="#phase8"><span>08</span> Contact Forms</a>
+            <a href="#phase9"><span>09</span> Address Forms</a>
+            <a href="#phase10"><span>10</span> Registration</a>
+            <a href="#phase11"><span>11</span> Multi-step Forms</a>
+            <a href="#phase12"><span>12</span> Professional Forms</a>
+        </nav>
+        <!-- THEME SWITCH -->
+        <div id="theme">
+            <p>Switch appearance</p>
+            <button id="darktheme">
+                <i class="fa-solid fa-moon dark"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- MAIN WEBSITE CONTENT -->
+    <main>
+        <!-- HERO -->
+        <section id="hero">
+            <header class="top-header">
+                <button id="humburger">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <p>Forms, where every interaction begins.</p>
+            </header>
+            <div class="heroContain">
+                <div class="heromsg">
+                    <h3>WELCOME to FormsLab</h3>
+                </div>
+                <div class="float-box explore">
+                    <i class="fa-solid fa-compass"></i>
+                    <span>Explore</span>
+                </div>
+
+                <div class="float-box practice">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Practice</span>
+                </div>
+                <div class="herodiag">
+                    <h4>HTML Forms</h4><br>
+                    <p class="h"><i class="fa-solid fa-user"></i> <span>Your Name </span></p>
+                    <p class="h"><i class="fa-solid fa-envelope"></i><span>Email Address</span></p>
+                    <p class="h"><i class="fa-solid fa-dice-four"></i><span>Choose Option</span><i class="fa-solid fa-angle-down"></i></p>
+                    <p><input type="checkbox" checked><label> I agree to the terms</label></p>
+                    <p><input type="submit"></p>
+                </div>
+            </div>
+        </section>
+        <!-- LEARNING PHASES -->
+        <section id="phase1">
+            <h4 class="sectionHeading">Basic Input Types</h4>
+            <div class="threedivcontainer">
+                <div class="slice">
+                    <p class="slicehead">01/ Text Input 
+                        <span>For names, titles and short, single-line text.</span>
+                    </p>
+                    <div class="abc">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" name="fullName" id="fullName" placeholder="Full name">
+                    </div>
+                </div>
+                <div class="slice">
+                    <p class="slicehead">02/ Email Input 
+                        <span>For accepting email address with built-in format validation.</span>
+                    </p>
+                    <div class="abc">
+                        <label for="email">Email Address</label>
+                        <input type="email" name="email" id="email" placeholder="you@example.com">
+                    </div>
+                </div>
+                <div class="slice">
+                    <p class="slicehead">03/ Password Input 
+                        <span>Visually masks the entered characters. It does not encrypt the value.</span>
+                    </p>
+                    <div class="abc">
+                        <label for="Password">Create Password</label>
+                        <input type="password" name="Password" placeholder="Enter password" id="password">
+                    </div>
+                </div>
+                <div class="slice">
+                     <p class="slicehead">04/ Telephone number
+                        <span>For accepting Telephone number. </span>
+                    </p>
+                    <div class="abc">
+                        <label for="phone">Create Password</label>
+                        <input type="tel" name="tel" placeholder="91+" id="phone">
+                    </div>
+                </div>
+                <div class="slice">
+                     <p class="slicehead">05/ Website URL 
+                        <span>For accepting website address. </span>
+                    </p>
+                    <div class="abc">
+                        <label for="url">URL<br></label>
+                        <input type="url" name="url" placeholder="your url" id="url">
+                    </div>
+                </div>
+                <div class="slice">
+                    <p class="slicehead">06/ Search field
+                        <span>Designed for Search quires.</span>
+                    </p>
+                    <div class="abc">
+                         <label for="search">Search</label>
+                        <input type="search" name="search" placeholder="search here.." id="search">
+                    </div>
+                </div>
+                <div class="slice">
+                    <p class="slicehead">07/ Hidden field
+                        <span>Stores value in the form without displaying a visible control.</span>
+                    </p>
+                    <div class="abc">
+                        <label for="hidden" id="hiddenlabel">Hidden input<br></label>
+                        <input type="hidden" id="hidden" name="userId" value="123">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- phase 2 --> 
+        <section id="phase2">
+            <h4 class="sectionHeading">Input Attributes</h4>
+            <div class="threedivcontainer">
+                <!-- CARD 01: BEHAVIOUR ATTRIBUTES -->
+                <div class="slice">
+                    <p class="slicehead">
+                        01/ Behaviour Attributes
+                        <span>Control how input fields behave.</span>
+                    </p>
+
+                    <div class="abc">
+
+                        <div class="field">
+                            <label for="placeholder">Placeholder</label>
+                            <input type="text" id="placeholder"
+                                placeholder="Enter your name">
+                        </div>
+
+                        <div class="field">
+                            <label for="value">Value</label>
+                            <input type="text" id="value"
+                                value="FormsLab">
+                        </div>
+
+                        <div class="field">
+                            <label for="readonly">Readonly</label>
+                            <input type="text" id="readonly"
+                                value="N230369" readonly>
+                        </div>
+
+                        <div class="field">
+                            <label for="disabled">Disabled</label>
+                            <input type="text" id="disabled"
+                                value="Not editable" disabled>
+                        </div>
+
+                        <div class="field">
+                            <label for="required">Required</label>
+                            <input type="text" id="required"
+                                placeholder="Mandatory field" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="autocomplete">Autocomplete</label>
+                            <input type="email" id="autocomplete"
+                                autocomplete="email"
+                                placeholder="Email address">
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- CARD 02: VALIDATION ATTRIBUTES -->
+
+                <div class="slice">
+
+                    <p class="slicehead">
+                        02/ Validation Attributes
+                        <span>Restrict and validate entered values.</span>
+                    </p>
+
+                    <div class="abc">
+
+                        <div class="field">
+                            <label for="length">Minlength &amp; Maxlength</label>
+                            <input type="text" id="length"
+                                placeholder="5 to 10 characters"
+                                minlength="5"
+                                maxlength="10">
+                        </div>
+
+                        <div class="field">
+                            <label for="pattern">Pattern</label>
+                            <input type="text" id="pattern"
+                                placeholder="6-digit PIN"
+                                pattern="[0-9]{6}"
+                                maxlength="6">
+                        </div>
+
+                        <div class="field">
+                            <label for="minmax">Min &amp; Max</label>
+                            <input type="number" id="minmax"
+                                placeholder="1 to 100"
+                                min="1"
+                                max="100">
+                        </div>
+
+                        <div class="field">
+                            <label for="step">Step</label>
+                            <input type="number" id="step"
+                                min="0"
+                                max="100"
+                                step="5"
+                                value="10">
+                        </div>
+
+                        <div class="field">
+                            <label for="accept">Accept</label>
+                            <input type="file" id="accept"
+                                accept="image/*">
+                        </div>
+
+                        <div class="field">
+                            <label for="multiple">Multiple</label>
+                            <input type="file" id="multiple"
+                                multiple>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- CARD 03: ADVANCED ATTRIBUTES -->
+
+                <div class="slice">
+
+                    <p class="slicehead">
+                        03/ Advanced Attributes
+                        <span>Explore additional input capabilities.</span>
+                    </p>
+
+                    <div class="abc">
+
+                        <div class="field">
+                            <label for="inputmode">Inputmode</label>
+                            <input type="text" id="inputmode"
+                                inputmode="numeric"
+                                placeholder="Numeric keyboard">
+                        </div>
+
+                        <div class="field">
+                            <label for="size">Size</label>
+                            <input type="text" id="size"
+                                size="15"
+                                placeholder="Input width">
+                        </div>
+
+                        <div class="field">
+                            <label for="course">List &amp; Datalist</label>
+                            <input type="text" id="course"
+                                list="courses"
+                                placeholder="Choose a course">
+
+                            <datalist id="courses">
+                                <option value="Computer Science"></option>
+                                <option value="Electronics"></option>
+                                <option value="Mechanical"></option>
+                                <option value="Civil"></option>
+                            </datalist>
+                        </div>
+
+                        <div class="field">
+                            <label for="spellcheck">Spellcheck</label>
+                            <input type="text" id="spellcheck"
+                                spellcheck="true"
+                                placeholder="Check spelling">
+                        </div>
+
+                        <div class="field">
+                            <label for="autofocus">Autofocus</label>
+                            <input type="text" id="autofocus"
+                                placeholder="Automatic focus">
+
+                            <span class="attribute-note">
+                                Autofocus is intentionally not activated
+                                in this demonstration.
+                            </span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="phase3">3</section>
+        <section id="phase4">4</section>
+        <section id="phase5">5</section>
+        <section id="phase6">6</section>
+        <section id="phase7">7</section>
+        <section id="phase8">8</section>
+        <section id="phase9">9</section>
+        <section id="phase10">10</section>
+        <section id="phase11">11</section>
+        <section id="phase12">12</section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
