@@ -1,40 +1,58 @@
 #phase2 {
     padding-bottom: 40px;
 }
+
+/* GRID */
+
 #phase2 .threedivcontainer {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 22px;
     align-items: start;
 }
+
+/* CARDS */
+
 #phase2 .slice {
     width: 100%;
     min-width: 0;
     box-sizing: border-box;
+
     background: var(--card-bg);
     color: var(--text);
+
     border: 1px solid var(--border);
     border-radius: 12px;
     box-shadow: var(--card-shadow);
+
     overflow: hidden;
 }
+
+/* CARD HEADING */
+
 #phase2 .slicehead {
     margin: 0;
     padding: 16px 18px;
+
     color: var(--text);
     font-size: 15px;
     font-weight: 600;
+
     border-bottom: 1px solid var(--border);
 }
 
 #phase2 .slicehead span {
     display: block;
     margin-top: 5px;
+
     color: var(--muted);
     font-size: 11px;
     font-weight: 400;
     line-height: 1.5;
 }
+
+/* INPUT CONTAINER */
+
 #phase2 .abc {
     display: flex;
     flex-direction: column;
@@ -42,6 +60,8 @@
     padding: 8px 18px 18px;
     min-width: 0;
 }
+
+/* EACH FIELD */
 
 #phase2 .field {
     display: flex;
@@ -56,8 +76,10 @@
     padding: 12px 0;
 }
 
+/* SEPARATOR */
+
 #phase2 .field + .field {
-    border-top: 1px solid var(--muted);
+    border-top: 1px solid var(--border);
     padding-top: 16px;
 }
 
@@ -130,14 +152,12 @@
 
 #phase2 .field input[type="file"] {
     display: block;
-
     width: 100%;
     min-width: 0;
     max-width: 100%;
     box-sizing: border-box;
 
     padding: 8px;
-
     background: var(--bg);
     color: var(--muted);
 
@@ -148,19 +168,24 @@
     font-size: 11px;
 }
 
+/* NOTE */
+
 #phase2 .attribute-note {
     display: block;
-
     color: var(--muted);
     font-size: 11px;
     line-height: 1.5;
-} 
+}
+
+/* MOBILE */
 
 @media (max-width: 700px) {
+
     #phase2 .threedivcontainer {
         grid-template-columns: minmax(0, 1fr);
         gap: 20px;
     }
+
     #phase2 .abc {
         padding-left: 15px;
         padding-right: 15px;
